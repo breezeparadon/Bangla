@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+.env*
+docs
+Dockerfile
+docker-compose.yml
+.dockerignore
+!.env.example
