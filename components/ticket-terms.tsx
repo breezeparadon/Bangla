@@ -3,7 +3,7 @@ import { stadium } from "@/lib/stadium";
 
 const terms = [
   { title: "What your ticket includes", text: "Each ticket covers the full card for the selected night and includes a stadium T-shirt." },
-  { title: "Seating", text: "Standard seating offers a raised view of the ring. VIP seats are beside the ring. This booking flow lets you select a section." },
+  { title: "Seating", text: "Stadium seating offers a raised view of the ring. Ringside seats are beside the ring. This booking flow lets you select a section." },
   { title: "Arriving at the stadium", text: `Doors open at ${stadium.doors} and the first fight starts at ${stadium.start} Phuket time. For live purchases, show your booking confirmation at the box office.` },
   { title: "Date changes, cancellations and refunds", text: "The stadium lists ticket sales as final, with exceptions if the event is cancelled or valid tickets cannot be delivered. Contact the stadium about an existing booking.", href: `${stadium.website}/cancellation-policy/` },
 ];

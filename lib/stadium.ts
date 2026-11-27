@@ -14,8 +14,8 @@ export const stadium = {
 };
 
 export const ticketTypes = {
-  standard: { name: "Standard", seat: "Stadium seating", price: 1600 },
-  vip: { name: "VIP", seat: "Ringside seating", price: 2000 },
+  standard: { name: "Stadium", seat: "Raised view of the ring", price: 1600 },
+  vip: { name: "Ringside", seat: "Seats beside the ring", price: 2000 },
 } as const;
 
 export type TicketType = keyof typeof ticketTypes;

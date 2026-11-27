@@ -5,7 +5,7 @@
 ## เป้าหมายเว็บไซต์
 
 - ภายใน 3 วินาทีแรก ผู้ใช้ควรเข้าใจว่า Bangla Boxing Stadium คือสนามมวยไทยในป่าตอง ภูเก็ต มีการแข่งขันสด และเปิดขายตั๋วเข้าชม
-- ให้ผู้ใช้ดูรอบที่กำลังจะมาถึง เปรียบเทียบตั๋ว VIP กับ Standard และเริ่มจองได้ง่ายทั้งบนมือถือและเดสก์ท็อป
+- ให้ผู้ใช้ดูรอบที่กำลังจะมาถึง เปรียบเทียบตั๋ว Ringside กับ Stadium และเริ่มจองได้ง่ายทั้งบนมือถือและเดสก์ท็อป
 - ใช้ภาพและวิดีโอสนามจริง ประวัติสนาม ข้อมูลติดต่อ และรีวิวผู้ชมเพื่อสร้างความน่าเชื่อถือ
 - เว็บไซต์ใช้ภาษาอังกฤษใน Draft แรก ภาษาที่จะเพิ่มและวิธีจัดการคำแปลให้ยืนยันก่อนพัฒนาระบบหลายภาษา
 
@@ -41,7 +41,7 @@ Checkout Preview แสดงรอบชก ตั๋ว จำนวน แล
 ### Home
 
 1. **Hero** ใช้วิดีโอการแข่งขันเป็นพื้นหลังและหัวข้อ “BANGLA BOXING STADIUM” บอกให้ชัดว่ามีการแข่งขันมวยไทยสดและขายตั๋วเข้าชม แสดงคืนชกถัดไป วันที่ เวลา สถานที่ และราคาเริ่มต้นต่อคน ปุ่มหลัก “Book Your Fight Night” พาไป Quick Booking ปุ่มรอง “Fight Schedule” เปิดหน้าตารางแข่ง
-2. **Quick Booking** กด Dropdown Fight date เพื่อเปิดปฏิทินรายเดือนขนาดย่อที่ใช้รูปแบบและข้อมูลเดียวกับหน้า Book Ticket ปฏิทินปิดและแสดงวันกับเวลาที่เลือกในช่อง เลือกตั๋ว VIP หรือ Standard และจำนวนผู้เข้าชม แสดงราคาต่อคนตามประเภทตั๋วที่เลือกและยอดรวมตามจำนวนผู้เข้าชม แสดงโปสเตอร์ตามวันที่เลือก และใช้ภาพจากสนามพร้อมข้อความ “Poster coming soon” เมื่อยังไม่มีโปสเตอร์ ปุ่ม “Continue to Booking” เปิดหน้า Book Ticket ในขั้นเลือกที่นั่งพร้อมค่าที่กรอกไว้
+2. **Quick Booking** กด Dropdown Fight date เพื่อเปิดปฏิทินรายเดือนขนาดย่อที่ใช้รูปแบบและข้อมูลเดียวกับหน้า Book Ticket ปฏิทินปิดและแสดงวันกับเวลาที่เลือกในช่อง เลือกตั๋ว Ringside หรือ Stadium และจำนวนผู้เข้าชม แสดงราคาต่อคนตามประเภทตั๋วที่เลือกและยอดรวมตามจำนวนผู้เข้าชม แสดงโปสเตอร์ตามวันที่เลือก และใช้ภาพจากสนามพร้อมข้อความ “Poster coming soon” เมื่อยังไม่มีโปสเตอร์ ปุ่ม “Continue to Booking” เปิดหน้า Book Ticket ในขั้นเลือกที่นั่งพร้อมค่าที่กรอกไว้
 **Upcoming fight nights (เพิ่มตามรีวิว)** ต่อจาก Quick Booking แสดง 7 รอบถัดไปจากข้อมูลกลาง เป็น Card Carousel เลื่อนด้วยปุ่ม ลูกศรคีย์บอร์ด หรือสัมผัส ปุ่มเลื่อนวนกลับเมื่อถึงปลายรายการ แสดงวัน เวลา ราคา และสถานะโปสเตอร์ พร้อมลิงก์จองของรอบนั้น
 
 3. **Bangla Boxing Stadium** แสดงภาพสไลด์ทางซ้ายบนเดสก์ท็อปและข้อความแนะนำสนามด้านขวา ใต้ส่วนนี้มีกล่องสถิติ 3 กล่องตามบรีฟ ได้แก่ “65 Expert”, “5,340 Fight” และ “20 Years” โดยให้ยืนยันตัวเลขก่อนเผยแพร่
@@ -53,7 +53,7 @@ Checkout Preview แสดงรอบชก ตั๋ว จำนวน แล
 6. **Reviews & Testimonials** ใช้การ์ดเลื่อนได้และจัดรูปแบบให้รองรับ Google Reviews ในอนาคต ใช้ข้อความและรูปตัวอย่างที่มีป้าย “Sample review” ใน Draft จนกว่าจะมีรีวิวจริง
 7. **FAQ** ใช้ Accordion สำหรับคำถามต่อไปนี้ คำตอบเรื่องเวลาเข้า การจองคืนนี้ e-ticket และการเปลี่ยนหรือยกเลิกตั๋วต้องอิงข้อมูลที่สนามยืนยัน
    - How do I book a Muay Thai ticket?
-   - What is the difference between VIP and Standard?
+   - What is the difference between Ringside and Stadium?
    - What time should I arrive?
    - Can I book tickets for tonight?
    - Will I receive an e-ticket?
@@ -74,7 +74,7 @@ Checkout Preview แสดงรอบชก ตั๋ว จำนวน แล
 - วางส่วนเงื่อนไขของการจองต่อจากรายการแข่งขัน แยกสิ่งที่ตั๋วครอบคลุม การจัดที่นั่ง การเข้าชม การเปลี่ยนวัน การยกเลิกและคืนเงินตามข้อมูลของ Bangla Boxing Stadium
 - Flow ในการ Checkout จะเป็นแบบในหน้านี้ https://patongboxingstadiumticket.com/tickets ซึ่งจะมี Phase ในการ Checkout ดังนี้
   - Date : แสดงหน้าปฏิทินให้เลือก
-  - Tickets and guests เลือกที่นั่ง VIP และ Standard พร้อมจำนวนคน
+  - Tickets and guests เลือกที่นั่ง Ringside และ Stadium พร้อมจำนวนคน
   - Your contact details : เป็น Form ให้กรอกข้อมูลการจอง โดยจะมีข้อมูลที่ต้องกรอกดังนี้
     - Your Name (Full Name)
     - Phone Number ที่สามารถเลือก Country or code ได้ เช่น +66 และมีช่องที่ในเบอร์โทร
@@ -112,13 +112,13 @@ Checkout Preview แสดงรอบชก ตั๋ว จำนวน แล
 - **Frontend** ใช้ Next.js, React และ Tailwind CSS เป็นหลัก แยกคอมโพเนนต์ที่ใช้ร่วมกันไว้ใน `components/` แยกข้อมูลตัวอย่างออกจาก UI เพื่อเปลี่ยนแหล่งข้อมูลได้ในภายหลัง
 - **CMS ในเฟสถัดไป** ใช้ WordPress ให้ลูกค้าแก้เนื้อหาได้ พิจารณา Headless WordPress ผ่าน WPGraphQL และ Custom Post Type สำหรับ Fight Night พร้อมช่องข้อมูลวันที่และเวลา โปสเตอร์ คู่ชก สถานที่ ประเภทตั๋ว ราคา และภาพที่นั่ง ใช้ Pages และฟิลด์ตามโครงสร้างเนื้อหาสำหรับหน้าคงที่
 - **ระบบขายตั๋วในเฟสถัดไป (ตัดสินใจ 16 พ.ย. 2569)** ใช้ WooCommerce จัดการ Cart, Checkout, Order, อีเมลยืนยัน และ Refund รับชำระผ่านปลั๊กอิน Opn Payments (Omise) รองรับ Guest Checkout ไม่บังคับล็อกอิน หน้า Cart, Checkout และ Order Received ใน Draft ให้ยึดโครงสร้างตาม WooCommerce เพื่อย้ายไปทำบน WordPress ได้ตรงกัน การออก PDF e-ticket ยังรอสรุป
-- **การผูกรอบชกกับสินค้า (ตัดสินใจ 26 พ.ย. 2569 · แบบ B)** ใช้ Custom Post Type `Fight Night` หนึ่งโพสต์ต่อวัน เก็บวันที่ โปสเตอร์ สถานะ และจำนวนที่นั่ง (ถ้าต้องจำกัด) คู่กับสินค้า WooCommerce ตัวเดียวแบบ Variable ที่มีเพียง 2 Variation คือ Standard และ VIP ไม่สร้าง Variation ตามวันที่ ปลั๊กอินของโปรเจกต์ทำหน้าที่ดังนี้
+- **การผูกรอบชกกับสินค้า (ตัดสินใจ 26 พ.ย. 2569 · แบบ B)** ใช้ Custom Post Type `Fight Night` หนึ่งโพสต์ต่อวัน เก็บวันที่ โปสเตอร์ สถานะ และจำนวนที่นั่ง (ถ้าต้องจำกัด) คู่กับสินค้า WooCommerce ตัวเดียวแบบ Variable ที่มีเพียง 2 Variation คือ Stadium และ Ringside ไม่สร้าง Variation ตามวันที่ ปลั๊กอินของโปรเจกต์ทำหน้าที่ดังนี้
   - Listing grid (shortcode หรือ block) แสดงเฉพาะรอบที่ยังไม่ผ่านตามเวลา `Asia/Bangkok` ให้ทีมลูกค้าอัปโปสเตอร์แยกรายวันได้ การ์ดแต่ละวันลิงก์ไปหน้า Book Tickets (Single Product) ที่ `/book-ticket/?date=2026-11-26` ตาม SEO Sitemap
   - หน้า Single Product เลือกวันจากลิงก์ไว้ให้ ผู้ใช้เปลี่ยนวัน เลือกประเภทตั๋วและจำนวน แล้ว Add to Cart ไป Checkout
   - เก็บวันที่เป็น cart item meta (`woocommerce_add_cart_item_data`) ตรวจวันที่ขายได้ก่อนเพิ่มลงตะกร้า (`woocommerce_add_to_cart_validation`) แสดงใน Cart, Checkout, Order และอีเมล (`woocommerce_get_item_data`, `woocommerce_checkout_create_order_line_item`)
   - ถ้าต้องจำกัดที่นั่งต่อวัน ให้นับยอดจาก Order สถานะ processing และ completed
   - ใน Frontend Draft ปัจจุบัน Upcoming fight nights และ Fight Schedule เทียบเท่า Listing grid ส่วน Book Ticket Step 2 (`/book-ticket/?date=…`) เทียบเท่าหน้า Single Product
-  - ยังต้องยืนยัน: จำกัดที่นั่งต่อวันหรือแยกตาม Standard/VIP หรือไม่ หน้าบ้านเป็น WordPress theme หรือ headless (WooGraphQL หรือ Store API) และปลั๊กอินขายตั๋วที่เว็บเดิมใช้อยู่
+  - ยังต้องยืนยัน: จำกัดที่นั่งต่อวันหรือแยกตาม Stadium/Ringside หรือไม่ หน้าบ้านเป็น WordPress theme หรือ headless (WooGraphQL หรือ Store API) และปลั๊กอินขายตั๋วที่เว็บเดิมใช้อยู่
 - **ฟิลด์ Checkout (ตัดสินใจ 26 พ.ย. 2569)** ใช้ Billing fields ตามเว็บเดิม: First Name, Last Name, Country / Region, Street address, Apartment (optional), Town / City, State / County, Postcode / ZIP, Phone (optional), Email Address และ Order notes (optional)
 - **WordPress local** โปรเจกต์อยู่ที่ `/Users/cotacticstaff/Documents/Bangla Boxing` รันด้วย Docker Compose (`bangla-boxing_app`, `bangla-boxing_db`) เปิดที่ `http://localhost:8040` เปลี่ยนจาก 8039 เพราะชนกับ DriveSure
 - **บัญชีผู้ใช้ในเฟสถัดไป** พิจารณา Google, LINE หรือสมัครบัญชีผ่าน WordPress และใช้ JWT ตามแนวทางที่ยืนยัน เพื่อรองรับประวัติการจอง แหล่งข้อมูลรอบชกและ API สำหรับการจองจริงรอ URL และรายละเอียดจากทีม

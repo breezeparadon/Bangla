@@ -7,7 +7,7 @@ import "@fontsource/poppins/latin-800.css";
 import "./globals.css";
 
 const title = "Bangla Boxing Stadium | Live Muay Thai in Patong, Phuket";
-const description = "Watch live Muay Thai in the heart of Patong. Explore fight nights and compare Standard and VIP tickets at Bangla Boxing Stadium.";
+const description = "Watch live Muay Thai in the heart of Patong. Explore fight nights and compare Stadium and Ringside tickets at Bangla Boxing Stadium.";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 

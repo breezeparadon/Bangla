@@ -5,7 +5,7 @@ import { TicketTerms } from "@/components/ticket-terms";
 import { getBookingNights, selectionFromQuery, type BookingQuery } from "@/lib/booking";
 
 const title = "Book Tickets | Bangla Boxing Stadium";
-const description = "Choose a fight night in Phuket and compare Standard and VIP tickets for Bangla Boxing Stadium.";
+const description = "Choose a fight night in Phuket and compare Stadium and Ringside tickets for Bangla Boxing Stadium.";
 export const metadata: Metadata = { title, description, openGraph: { title, description, type: "website" } };
 
 export default async function BookTicketPage({ searchParams }: { searchParams: Promise<BookingQuery> }) {

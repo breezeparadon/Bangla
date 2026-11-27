@@ -88,7 +88,7 @@ export const articles: Article[] = [
         "If you expect to arrive late, contact the stadium before you leave. Keep your booking confirmation accessible on your phone so you can show it at the box office.",
       ] },
       { id: "seats", title: "Seats for a same-day booking", paragraphs: [
-        "Choose Standard for a raised view of the ring or VIP for a place close to the ropes. Both options cover the full card. For a same-day visit, check availability before setting out, especially during Phuket’s busiest months.",
+        "Choose Stadium for a raised view of the ring or Ringside for a place close to the ropes. Both options cover the full card. For a same-day visit, check availability before setting out, especially during Phuket’s busiest months.",
       ] },
     ],
   },
@@ -122,8 +122,8 @@ export const articles: Article[] = [
     image: { src: "/media/wide.webp", alt: "Spectators fill the raised stands around the ring at Bangla Boxing Stadium", width: 1920, height: 1080 },
     sections: [
       { id: "admission", title: "Ticket prices at Bangla", paragraphs: [
-        "The stadium’s ticket page lists Standard Stadium seats at ฿1,600 per person and VIP Ringside seats at ฿2,000 per person. Each ticket covers the full fight card. Check the live ticket page for your chosen date before you pay.",
-        "Standard gives you the wider angle from the stands. Choose VIP if being close to the ropes is worth the additional ฿400 per person to you.",
+        "The stadium’s ticket page lists Stadium seats at ฿1,600 per person and Ringside seats at ฿2,000 per person. Each ticket covers the full fight card. Check the live ticket page for your chosen date before you pay.",
+        "Stadium gives you the wider angle from the stands. Choose Ringside if being close to the ropes is worth the additional ฿400 per person to you.",
       ] },
       { id: "travel", title: "Travel to the stadium", paragraphs: [
         "The venue is a short walk from Jungceylon and Banzaan Fresh Market. If you’re staying outside central Patong, check the round-trip cost of a taxi or tuk-tuk and how you will get back after the last bout.",
@@ -141,10 +141,10 @@ export const articles: Article[] = [
     description: "How to choose your seat at Bangla Boxing Stadium, from the raised stands to the edge of the canvas.",
     image: { src: "/media/stadium-interior.webp", alt: "Bangla Boxing Stadium interior showing the ring and tiered seating", width: 1920, height: 1280 },
     sections: [
-      { id: "standard", title: "Standard seats in the stands", paragraphs: [
+      { id: "standard", title: "Stadium seats in the stands", paragraphs: [
         "The raised Stadium section gives you a broad view of the canvas. From there you can follow a fighter’s footwork, see how they use the corners and take in the atmosphere across the arena. It’s also the lower-priced of the two ticket types.",
       ] },
-      { id: "vip", title: "VIP seats at ringside", paragraphs: [
+      { id: "vip", title: "Ringside seats", paragraphs: [
         "Ringside puts you close to the ropes and corners. You can hear instructions between rounds and see the exchanges at close range. Choose this section if proximity matters more to you than a wide overhead view.",
       ] },
       { id: "planning", title: "Before you book", paragraphs: [

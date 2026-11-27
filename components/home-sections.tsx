@@ -13,7 +13,7 @@ const reasons = [
 
 const faqs = [
   { question: "How do I book a Muay Thai ticket?", answer: "Choose a date, ticket type and number of guests in Quick Booking. Continue to see your fight night and review your ticket selection." },
-  { question: "What is the difference between VIP and Standard?", answer: "VIP is the ringside option, with seats closer to the canvas. Standard seating gives you a raised view of the ring and the crowd." },
+  { question: "What is the difference between Ringside and Stadium?", answer: "Ringside seats are closer to the canvas. Stadium seating gives you a raised view of the ring and the crowd." },
   { question: "What time should I arrive?", answer: `Doors open at ${stadium.doors} and the first fight starts at ${stadium.start} Phuket time. Arrive early to find your seat before the first bell.` },
   { question: "Can I book tickets for tonight?", answer: "Same-day tickets depend on availability. Check the stadium’s live ticket page or contact the venue before heading over.", href: `${stadium.website}/product/bangla-boxing-stadium-tickets/`, label: "Check live tickets" },
   { question: "Will I receive an e-ticket?", answer: "The stadium emails your booking confirmation after payment through its live booking site. Show the confirmation at the box office on your phone or in print." },
