@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BookingFlow } from "@/components/booking-flow";
+import { TicketAbout } from "@/components/ticket-about";
 import { TicketTerms } from "@/components/ticket-terms";
 import { getBookingNights, selectionFromQuery, type BookingQuery } from "@/lib/booking";
 
@@ -14,6 +15,7 @@ export default async function BookTicketPage({ searchParams }: { searchParams: P
   return (
     <>
       <BookingFlow key={JSON.stringify(selection)} nights={nights} selection={selection} mode="booking" unavailable={query.date !== undefined && !selection} />
+      <TicketAbout />
       <TicketTerms />
     </>
   );
