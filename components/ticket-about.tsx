@@ -3,18 +3,17 @@ import Link from "next/link";
 import { articlePath } from "@/lib/articles";
 import { formatPrice, stadium, ticketTypes } from "@/lib/stadium";
 
-const { standard, vip } = ticketTypes;
+const { standard, vip } = ticketTypes; // prices only
 
 function BlogLink({ slug, children }: { slug: string; children: ReactNode }) {
   return <Link href={articlePath(slug)} className="font-semibold text-brand hover:underline">{children}</Link>;
 }
 
 // Copy mirrors the "About your ticket" product content on the WordPress build.
-// Seat names follow this draft's ticket data (Standard / VIP).
 const sections: { title: string; body: ReactNode }[] = [
   {
     title: "What Your Muay Thai Ticket Includes",
-    body: <>Muay Thai tickets at {stadium.name} cover the full fight card for that night, and a free stadium T-shirt comes with every seat. Two seating options are available. {standard.name} ({standard.seat.toLowerCase()}) gives you raised amphitheater views around the ring at {formatPrice(standard.price)}, while {vip.name} ({vip.seat.toLowerCase()}) puts you at the edge of the canvas at {formatPrice(vip.price)}. Both seats cost the same whether you book online through this page or pay at the gate, so reserving ahead simply secures your seat. Drinks and snacks are sold separately at the bars and vendor stands inside.</>,
+    body: <>Muay Thai tickets at {stadium.name} cover the full fight card for that night, and a free stadium T-shirt comes with every seat. Two seating options are available. Stadium seating gives you raised amphitheater views around the ring at {formatPrice(standard.price)}, while Ringside puts you at the edge of the canvas at {formatPrice(vip.price)}. Both seats cost the same whether you book online through this page or pay at the gate, so reserving ahead simply secures your seat. Drinks and snacks are sold separately at the bars and vendor stands inside.</>,
   },
   {
     title: "What to Expect on Fight Night",
@@ -22,7 +21,7 @@ const sections: { title: string; body: ReactNode }[] = [
   },
   {
     title: "Inside the Stadium",
-    body: <>The stadium is an open-air, two-level arena seating around 900 spectators across the {standard.name} and {vip.name} sections. Natural ventilation and ceiling fans keep the air moving, so dress for a warm Phuket evening rather than an air-conditioned theatre. Amphitheater-style seating wraps the ring, which keeps sightlines clear from every section. The ground floor has bars and snack vendors. Families are welcome, and free child seating is available on request at the box office. Our <BlogLink slug="muay-thai-family">Muay Thai family</BlogLink> guide covers which seats suit kids and how to handle a late finish. Our <BlogLink slug="bangla-stadium-patong">Bangla Stadium Patong</BlogLink> guide walks through the venue section by section.</>,
+    body: <>The stadium is an open-air, two-level arena seating around 900 spectators across the Stadium and Ringside sections. Natural ventilation and ceiling fans keep the air moving, so dress for a warm Phuket evening rather than an air-conditioned theatre. Amphitheater-style seating wraps the ring, which keeps sightlines clear from every section. The ground floor has bars and snack vendors. Families are welcome, and free child seating is available on request at the box office. Our <BlogLink slug="muay-thai-family">Muay Thai family</BlogLink> guide covers which seats suit kids and how to handle a late finish. Our <BlogLink slug="bangla-stadium-patong">Bangla Stadium Patong</BlogLink> guide walks through the venue section by section.</>,
   },
   {
     title: "How to Book Muay Thai Tickets and What Happens When You Arrive",
